@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Prestige Mobile Detailing</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- INTERNAL STYLESHEET (Requirement: internal stylesheet on at least one page) -->
+    <style>
+        .gallery-filter {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .gallery-filter button {
+            background: none;
+            border: 2px solid #ddd;
+            padding: 8px 20px;
+            margin: 5px;
+            border-radius: 25px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: inherit;
+            color: #666;
+        }
+
+        .gallery-filter button:hover,
+        .gallery-filter button.active {
+            border-color: #d4a017;
+            color: #d4a017;
+            background-color: rgba(212, 160, 23, 0.05);
+        }
+
+        .gallery-category {
+            margin-bottom: 50px;
+        }
+
+        .gallery-category h3 {
+            font-size: 22px;
+            color: #1b1b1b;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #d4a017;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html" class="nav-logo">PRESTIGE</a>
+        <div class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html" class="btn-book">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>Our Work</h1>
+        <p>Before and after photos from recent detailing jobs</p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section">
+        <h2 class="section-title">Before &amp; After Gallery</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 40px;">Every photo below shows real work done by Prestige Mobile Detailing on vehicles throughout the Greater Boston area. Photos are organized by package type.</p>
+
+        <!-- Essential Wash -->
+        <div class="gallery-category">
+            <h3>Essential Wash</h3>
+            <div class="gallery-full-grid">
+                <div class="gallery-full-item">
+                    <img src="images/detail1.jpg" alt="Honda Civic exterior before and after Essential Wash">
+                    <div class="caption">Honda Civic - Exterior Wash</div>
+                </div>
+                <div class="gallery-full-item">
+                    <img src="images/detail3.jpg" alt="Toyota Camry tire and rim cleaning">
+                    <div class="caption">Toyota Camry - Tire &amp; Rim Detail</div>
+                </div>
+                <div class="gallery-full-item">
+                    <img src="images/gallery1.jpg" alt="Ford F-150 truck bed cleaning">
+                    <div class="caption">Ford F-150 - Truck Wash</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Full Detail -->
+        <div class="gallery-category">
+            <h3>Full Detail</h3>
+            <div class="gallery-full-grid">
+                <div class="gallery-full-item">
+                    <img src="images/detail2.jpg" alt="BMW 3 Series interior deep clean">
+                    <div class="caption">BMW 3 Series - Interior Deep Clean</div>
+                </div>
+                <div class="gallery-full-item">
+                    <img src="images/gallery2.jpg" alt="Audi A4 full detail interior and exterior">
+                    <div class="caption">Audi A4 - Full Interior &amp; Exterior</div>
+                </div>
+                <div class="gallery-full-item">
+                    <img src="images/detail4.jpg" alt="Honda Accord dashboard and console detail">
+                    <div class="caption">Honda Accord - Dashboard Detail</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Showroom Package -->
+        <div class="gallery-category">
+            <h3>Showroom Package</h3>
+            <div class="gallery-full-grid">
+                <div class="gallery-full-item">
+                    <img src="images/detail3.jpg" alt="Mercedes C-Class paint correction and ceramic coat">
+                    <div class="caption">Mercedes C-Class - Paint Correction</div>
+                </div>
+                <div class="gallery-full-item">
+                    <img src="images/detail1.jpg" alt="Porsche 911 full showroom detail">
+                    <div class="caption">Porsche 911 - Showroom Finish</div>
+                </div>
+                <div class="gallery-full-item">
+                    <img src="images/about.jpg" alt="Tesla Model 3 ceramic coating application">
+                    <div class="caption">Tesla Model 3 - Ceramic Coating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+        <h2>Want your car to look this good?</h2>
+        <a href="contact.html" class="btn-dark">Book Your Detail</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">PRESTIGE</a>
+                <p>Mobile Detailing &middot; Greater Boston</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <p><a href="mailto:info@prestigedetail.com">info@prestigedetail.com</a></p>
+                <p><a href="tel:6175550192">(617) 555-0192</a></p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Prestige Mobile Detailing. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

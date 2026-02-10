@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Mobile Detailing | Greater Boston Car Detailing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVIGATION (Fixed Element 1) -->
+    <nav>
+        <a href="index.html" class="nav-logo">PRESTIGE</a>
+        <div class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html" class="btn-book">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION (Background Image) -->
+    <section class="hero">
+        <h1>We Come To You.</h1>
+        <p>Professional car detailing at your home, office, or anywhere in the Greater Boston area. Premium results. Zero hassle.</p>
+        <a href="contact.html" class="btn-hero">Book Your Detail</a>
+    </section>
+
+    <!-- PACKAGES SECTION -->
+    <section class="section section-alt">
+        <h2 class="section-title">Our Packages</h2>
+        <div class="packages-grid">
+
+            <!-- Essential Wash -->
+            <div class="package-card">
+                <h3>Essential Wash</h3>
+                <div class="package-price">$75</div>
+                <ul>
+                    <li>Exterior hand wash</li>
+                    <li>Tire &amp; rim cleaning</li>
+                    <li>Tire shine applied</li>
+                    <li>Window cleaning</li>
+                </ul>
+                <a href="contact.html" class="btn-outline">Book</a>
+            </div>
+
+            <!-- Full Detail (Featured) -->
+            <div class="package-card featured">
+                <span class="package-badge">Most Popular</span>
+                <h3>Full Detail</h3>
+                <div class="package-price">$150</div>
+                <ul>
+                    <li>Everything in Essential</li>
+                    <li>Interior deep clean</li>
+                    <li>Dashboard &amp; console wipe</li>
+                    <li>Leather conditioning</li>
+                    <li>Air vent dusting</li>
+                </ul>
+                <a href="contact.html" class="btn-book">Book</a>
+            </div>
+
+            <!-- Showroom -->
+            <div class="package-card">
+                <h3>Showroom</h3>
+                <div class="package-price">$275</div>
+                <ul>
+                    <li>Everything in Full Detail</li>
+                    <li>Clay bar treatment</li>
+                    <li>Paint polish &amp; correction</li>
+                    <li>Ceramic spray coating</li>
+                    <li>Engine bay cleaning</li>
+                </ul>
+                <a href="contact.html" class="btn-outline">Book</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY PRESTIGE -->
+    <section class="section">
+        <h2 class="section-title">Why Prestige?</h2>
+        <div class="benefits-grid">
+            <div class="benefit-item">
+                <div class="benefit-icon">&#128663;</div>
+                <h4>We Come To You</h4>
+                <p>No need to drive anywhere. We detail your car at your home, office, or apartment complex.</p>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">&#9733;</div>
+                <h4>Premium Products</h4>
+                <p>We only use professional-grade, eco-friendly detailing products. No cheap stuff from the gas station.</p>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">&#11088;</div>
+                <h4>5-Star Rated</h4>
+                <p>Over 200 five-star reviews on Google. Our work speaks for itself.</p>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">&#128197;</div>
+                <h4>Easy Online Booking</h4>
+                <p>Book your detail in under two minutes. Pick your package, pick your time, and you are all set.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEFORE AND AFTER GALLERY PREVIEW -->
+    <section class="section section-alt">
+        <h2 class="section-title">Before and After</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/detail1.jpg" alt="Sedan detail - before and after">
+                <p class="gallery-label">Sedan - Full Detail</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/detail2.jpg" alt="SUV detail - before and after">
+                <p class="gallery-label">SUV - Showroom Package</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery1.jpg" alt="Truck bed detail - before and after">
+                <p class="gallery-label">Truck - Essential Wash</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery2.jpg" alt="Luxury interior detail - before and after">
+                <p class="gallery-label">Interior - Full Detail</p>
+            </div>
+        </div>
+        <div class="gallery-link">
+            <a href="gallery.html">View Full Gallery &rarr;</a>
+        </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS -->
+    <section class="section">
+        <h2 class="section-title">What Customers Say</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Best detail I've ever had. My car looked brand new and I didn't have to leave my house."</p>
+                <span class="review-author">&mdash; Jake R.</span>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Came to my office parking lot and had my car done by the time I got out of work. 10 out of 10 would recommend."</p>
+                <span class="review-author">&mdash; Maria T.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+        <h2>Ready for that showroom shine?</h2>
+        <a href="contact.html" class="btn-dark">Book Now</a>
+    </section>
+
+    <!-- FOOTER (Fixed Element 2) -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">PRESTIGE</a>
+                <p>Mobile Detailing &middot; Greater Boston</p>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <p><a href="mailto:info@prestigedetail.com">info@prestigedetail.com</a></p>
+                <p><a href="tel:6175550192">(617) 555-0192</a></p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Prestige Mobile Detailing. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
